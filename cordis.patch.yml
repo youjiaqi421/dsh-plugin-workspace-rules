@@ -1,0 +1,3 @@
+- insert:
+    - id: workspace-rules
+      name: dsh-plugin-workspace-rules
